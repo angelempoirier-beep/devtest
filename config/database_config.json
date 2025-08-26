@@ -1,0 +1,6 @@
+{
+  "db_user": "admin",
+  "db_password": "SuperSecretPass123!",
+  "db_host": "localhost",
+  "db_port": 5432
+}
